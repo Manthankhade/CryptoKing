@@ -1,4 +1,10 @@
 {
-  "name": "cryptoapp",
-  "displayName": "cryptoapp"
+  "expo": {
+    "name": "Crypto App",
+    "slug": "react-native-crypto-app",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+    "entryPoint": "index.js"
+  }
 }
